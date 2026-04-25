@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+.rbc-event {
+  background-color: #5170ff !important;
+  border: none !important;
+}
+
+.rbc-toolbar button {
+  color: #475569;
+}
+.rbc-toolbar button.rbc-active {
+  background-color: #eef4ff !important;
+  color: #3d58e0 !important;
+}
+
+.rbc-today {
+  background-color: #fffbeb !important;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
